@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "English as a Foreign Language Lesson Framework \u2014 interactive lesson composer",
+  "description": "English as a Foreign Language Lesson Framework — interactive lesson composer",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -18,8 +18,8 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.3",
-    "vite": "^5.4.10",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.3.8",
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1"
   }
